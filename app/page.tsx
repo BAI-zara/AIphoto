@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { AgeGenerator } from "@/components/AgeGenerator";
 import { AuthNav } from "@/components/AuthNav";
 

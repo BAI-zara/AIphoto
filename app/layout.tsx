@@ -1,23 +1,15 @@
-import type { Metadata } from "next";
-import { AppProviders } from "@/components/AppProviders";
-import "./globals.css";
+export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "AgeLens AI - AI Age Preview",
-  description:
-    "Upload a face photo and generate AI age preview variations for entertainment purposes."
-};
+import { ClerkProvider } from "@clerk/nextjs";
 
-export default function RootLayout({
-  children
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" translate="no" suppressHydrationWarning>
-      <body>
-        <AppProviders>{children}</AppProviders>
-      </body>
-    </html>
+    <ClerkProvider
+      publishableKey={process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY}
+    >
+      <html lang="en">
+        <body>{children}</body>
+      </html>
+    </ClerkProvider>
   );
 }

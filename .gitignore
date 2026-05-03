@@ -1,4 +1,13 @@
 
 # clerk configuration (can include secrets)
 /.clerk/
+
+# local environment variables
+.env*.local
+
+# Next.js build output
+.next/
+
 node_modules
+
+.vercel

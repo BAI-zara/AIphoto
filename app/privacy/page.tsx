@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { PolicyPage } from "@/components/PolicyPage";
 
 export default function PrivacyPage() {
