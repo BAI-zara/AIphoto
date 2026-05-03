@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/components/AppProviders.tsx/proxy.mjs"],"sourcesContent":["import { registerClientReference } from \"react-server-dom-turbopack/server.edge\";\nexport const AppProviders = registerClientReference(\n    function() { throw new Error(\"Attempted to call AppProviders() from the server but AppProviders is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.\"); },\n    \"[project]/components/AppProviders.tsx\",\n    \"AppProviders\",\n);\n"],"names":[],"mappings":";;;;;;AACO,MAAM,eAAe,CAAA,GAAA,+PAAA,CAAA,0BAAuB,AAAD,EAC9C;IAAa,MAAM,IAAI,MAAM;AAAwO,GACrQ,yCACA"}},
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 19, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 24, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 29, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/app/layout.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { AppProviders } from \"@/components/AppProviders\";\nimport \"./globals.css\";\n\nexport const metadata: Metadata = {\n  title: \"AgeLens AI - AI Age Preview\",\n  description:\n    \"Upload a face photo and generate AI age preview variations for entertainment purposes.\"\n};\n\nexport default function RootLayout({\n  children\n}: Readonly<{\n  children: React.ReactNode;\n}>) {\n  return (\n    <html lang=\"en\" translate=\"no\" suppressHydrationWarning>\n      <body>\n        <AppProviders>{children}</AppProviders>\n      </body>\n    </html>\n  );\n}\n"],"names":[],"mappings":";;;;;;;;;;AAIO,MAAM,WAAqB;IAChC,OAAO;IACP,aACE;AACJ;AAEe,SAAS,WAAW,EACjC,QAAQ,EAGR;IACA,qBACE,wPAAC;QAAK,MAAK;QAAK,WAAU;QAAK,wBAAwB;kBACrD,cAAA,wPAAC;sBACC,cAAA,wPAAC,2HAAA,CAAA,eAAY;0BAAE;;;;;;;;;;;;;;;;AAIvB"}},
+    {"offset": {"line": 67, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

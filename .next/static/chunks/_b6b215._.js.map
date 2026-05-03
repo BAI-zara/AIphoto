@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/components/AppProviders.tsx"],"sourcesContent":["\"use client\";\n\nimport { ClerkProvider } from \"@clerk/nextjs\";\n\nexport function AppProviders({ children }: { children: React.ReactNode }) {\n  return (\n    <ClerkProvider\n      signInUrl=\"/sign-in\"\n      signUpUrl=\"/sign-up\"\n      signInFallbackRedirectUrl=\"/#try\"\n      signUpFallbackRedirectUrl=\"/#try\"\n      appearance={{\n        variables: {\n          colorPrimary: \"#6366F1\",\n          colorText: \"#111827\",\n          borderRadius: \"0.75rem\"\n        }\n      }}\n    >\n      {children}\n    </ClerkProvider>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAA;;;AAIO,SAAS,aAAa,EAAE,QAAQ,EAAiC;IACtE,qBACE,6LAAC,4KAAA,CAAA,gBAAa;QACZ,WAAU;QACV,WAAU;QACV,2BAA0B;QAC1B,2BAA0B;QAC1B,YAAY;YACV,WAAW;gBACT,cAAc;gBACd,WAAW;gBACX,cAAc;YAChB;QACF;kBAEC;;;;;;AAGP;KAlBgB"}},
+    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
